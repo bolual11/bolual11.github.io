@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolu Alagbe portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#e3eeff,#102a66);--land:light-dark(#ffffff,#0a1a42);--card:light-dark(#ffffff,#13306f);--ink:light-dark(#0b1f4d,#eef4ff);--soft:light-dark(#46597e,#b9c9ea);--brown:light-dark(#1e40af,#9cc0ff);--mag:light-dark(#1d4ed8,#7fb0ff);--neg:light-dark(#9db9ee,#4f73c4);--line:light-dark(#d3e0f5,#264682)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--land);color:var(--ink);font:16px/1.6 Overpass,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
+h3{font-size:20px;line-height:1.2}
+a{color:var(--mag)}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--soft);max-width:65ch;margin:0 0 28px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding:0;list-style:none}
+.tags li{font-size:13px;padding:2px 10px;border:1px solid var(--line);border-radius:99px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--land);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-weight:800;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:10px 0}
+nav a:hover,nav a:focus-visible{color:var(--mag)}
+</style>
+<nav><div class="wrap"><b>Bolu Alagbe</b><a href="#projects">Projects</a><a href="#dashboards">Dashboards</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{background:#14338f;color:#fff}
+.hero .btn{border-color:#fff;color:#fff}
+.hero .btn.main{background:#fff;border-color:#fff;color:#14338f}
+.hero .meta{color:#d6e4ff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,60px)}
+.hero p{font-size:18px;margin:16px 0}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:600;font-size:15px}
+.hero .meta span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#7fb0ff;margin-right:8px;vertical-align:middle}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--mag);border-color:var(--mag);color:#fff}
+.shot{background:var(--card);border-radius:8px;padding:8px;box-shadow:0 18px 40px -18px rgba(11,31,77,.45)}
+.shot img{border-radius:4px}
+.shot figcaption{font-size:13px;color:var(--soft);padding:8px 4px 2px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero band"><div class="wrap">
+  <div>
+    <h1>Bolu Alagbe</h1>
+    <p>Data Science student at the University of Calgary. I build dashboards, machine learning models and the software around them.</p>
+    <div class="meta"><span>Dean's List, Fall 2025 and Winter 2026</span><span>Graduating 2028</span><span>Calgary, open to remote</span></div>
+    <div class="btns"><a class="btn main" href="#contact">Get in touch</a><a class="btn" href="https://www.linkedin.com/in/bolu-alagbe-28t/">LinkedIn</a></div>
+  </div>
+  <figure class="shot" style="margin:0"><img src="img/world-dev.jpg" alt="Power BI dashboard of World Bank indicators with world maps of GDP per capita, electricity access and CO2 emissions, plus a wealth vs life expectancy scatter plot"><figcaption>Global Development Indicators, Power BI. World Bank data for 217 countries, 1990 to 2023.</figcaption></figure>
+</div></header>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:22px;display:flex;flex-direction:column}
+.card .kind{font-size:13px;color:var(--brown);font-weight:600;margin-bottom:6px}
+.card p{margin:10px 0 0;color:var(--soft)}
+.card.big{grid-column:span 2}
+@media(max-width:760px){.card.big{grid-column:auto}}
+</style>
+<section id="projects" class="band"><div class="wrap">
+  <h2>Projects</h2>
+  <p class="lede">Machine learning, data pipelines and full stack work, from school, clubs and my own time.</p>
+  <div class="grid" id="proj"></div>
+</div></section>
+
+<style>
+#dashboards{background:var(--sea)}
+.dash{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,3vw,40px);align-items:center;margin-top:36px}
+.dash.flip{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.dash.flip .shot{order:2}
+.dash h3{font-size:24px}
+.dash p{margin:10px 0 0}
+.find{font-size:20px;font-weight:700;color:var(--ink);border-left:4px solid var(--mag);padding-left:12px;margin-top:14px!important}
+.ba{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:10px;align-items:start}
+.ba figcaption b{color:var(--ink)}
+.bars{display:grid;gap:10px;margin-top:8px}
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3.5em;gap:10px;align-items:center;font-size:15px}
+.bar .track{height:22px;position:relative;background:var(--line);border-radius:3px}
+.bar .fill{position:absolute;top:0;bottom:0;border-radius:3px}
+.bar .zero{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink);left:33.33%}
+.bar .v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.mini{display:flex;flex-wrap:wrap;gap:24px;margin-top:16px}
+.mini div{font-size:14px;color:var(--soft)}
+.mini b{display:block;font-size:34px;line-height:1;color:var(--ink)}
+.also{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--soft)}
+@media(max-width:820px){.dash,.dash.flip{grid-template-columns:minmax(0,1fr)}.dash.flip .shot{order:0}.ba{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="dashboards" class="band"><div class="wrap">
+  <h2>Dashboards and data visualization</h2>
+  <p class="lede">Selected work from DATA 482 (Data Visualization) at the University of Calgary, built in Power BI, Tableau and Excel.</p>
+
+  <div class="dash">
+    <figure class="shot" style="margin:0"><img src="img/world-dev.jpg" alt="Global development dashboard with three maps and a scatter plot"></figure>
+    <div>
+      <h3>Global Development Indicators</h3>
+      <ul class="tags"><li>Power BI</li><li>Shape maps</li><li>Azure Maps</li><li>World Bank data</li></ul>
+      <p>Merged six World Bank indicators for 217 countries from 1990 to 2023, removed regional aggregates and years with gaps, then built banded maps and a wealth vs life expectancy scatter with year and country filters.</p>
+      <p class="find">15 countries were still under 50% electricity access in 2023, down from 52 in 2000.</p>
+    </div>
+  </div>
+
+  <div class="dash flip">
+    <figure class="shot" style="margin:0"><img src="img/g7-energy.jpg" alt="Power BI dashboard comparing Canada with the G7 on solar, hydropower, energy use and political stability"></figure>
+    <div>
+      <h3>Canada vs the G7: Energy, Growth and Risk</h3>
+      <ul class="tags"><li>Power BI</li><li>2000 to 2024</li></ul>
+      <p>One page comparing Canada with the rest of the G7, with Canada highlighted throughout so it stands out against the grey.</p>
+      <p class="find">Canada leads the G7 in hydropower but was the last to adopt solar.</p>
+    </div>
+  </div>
+
+  <div class="dash">
+    <div class="ba">
+      <figure class="shot" style="margin:0"><img src="img/airbnb-before.jpg" alt="Original cluttered treemap of Airbnb prices by neighbourhood"><figcaption><b>Before:</b> treemap, unreadable labels</figcaption></figure>
+      <figure class="shot" style="margin:0"><img src="img/airbnb-after.jpg" alt="Redesigned sorted bar chart of median Airbnb price by Toronto neighbourhood"><figcaption><b>After:</b> sorted bars, median price, top 15</figcaption></figure>
+    </div>
+    <div>
+      <h3>Toronto Airbnb chart redesigns</h3>
+      <ul class="tags"><li>Tableau</li><li>Critique and redesign</li></ul>
+      <p>Took three weak charts on Toronto Airbnb listings and rebuilt them. A treemap became a sorted bar chart, an outlier stretched box plot became median price by room type, and a misleading dual axis chart became two aligned line charts.</p>
+      <p class="find">Entire homes and hotel rooms cost about twice as much as private or shared rooms.</p>
+    </div>
+  </div>
+
+  <div class="dash flip">
+    <div class="shot" style="padding:22px">
+      <h3 style="font-size:18px">Correlation with GPA, 2,000 students</h3>
+      <div class="bars" id="corr"></div>
+    </div>
+    <div>
+      <h3>How Daily Habits Relate to GPA</h3>
+      <ul class="tags"><li>Power BI</li><li>Group final project</li><li>Correlation analysis</li></ul>
+      <p>Group project on a student lifestyle dataset. Built a correlation matrix, study hours vs GPA by stress level, physical activity vs GPA, and a box plot of sleep by stress level.</p>
+      <p class="find">Study hours had the strongest link to GPA (r = 0.73). Sleep had almost none.</p>
+      <div class="mini"><div><b>3.26</b>Avg GPA, high stress</div><div><b>2.82</b>Avg GPA, low stress</div><div><b>~1 hr</b>Less sleep for high stress students</div></div>
+    </div>
+  </div>
+
+  <div class="dash">
+    <div class="shot" style="padding:22px">
+      <div class="mini" style="margin:0"><div><b>792</b>YouTube comments</div><div><b>10</b>Themes</div><div><b>5</b>Emotions scored</div></div>
+    </div>
+    <div>
+      <h3>Sentiment Analysis of the "Godfather of AI" Warning</h3>
+      <ul class="tags"><li>Power BI</li><li>GenAI</li><li>NLP</li></ul>
+      <p>Used GenAI to clean the comments and score each one for polarity, subjectivity and emotion, grouped them into themes, then built a dashboard showing the sentiment mix by theme and which emotions came up most.</p>
+    </div>
+  </div>
+
+  <p class="also">Also from this course: a Tableau look at 12 countries' economic development from 2000 to 2024, and Excel visuals on Canadian cybersecurity incidents by company size and industry.</p>
+</div></section>
+
+<style>
+.xp{display:grid;gap:0}
+.xp div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.xp b{font-size:18px}
+.xp span{color:var(--soft);font-size:15px}
+.xp p{grid-column:1/-1;margin:0;color:var(--soft)}
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:18px;margin-top:40px}
+.skills h3{font-size:16px;color:var(--brown);margin-bottom:4px}
+.skills p{margin:0}
+@media(max-width:560px){.xp div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="experience" class="band"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="xp" id="xp"></div>
+  <div class="skills" id="skills"></div>
+</div></section>
+
+<style>
+#contact{background:#14338f;color:#fff}
+#contact h2{color:#fff}
+#contact p{color:#d6e4ff;max-width:60ch}
+#contact .btn{border-color:#fff;color:#fff}
+#contact .btn.main{background:#fff;border-color:#fff;color:#14338f}
+.addr{font-size:15px;margin-top:14px}
+footer{padding:18px max(5vw,16px);font-size:13px;color:var(--soft)}
+</style>
+<section id="contact" class="band"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p>I'm looking for 2027 co-op and internship roles in data science, data analytics and data engineering, in Calgary or remote.</p>
+  <div class="btns"><a class="btn main" href="mailto:Bolualagbe100@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/bolu-alagbe-28t/">LinkedIn</a></div>
+  <p class="addr">Bolualagbe100@gmail.com</p>
+</div></section>
+<footer><div class="wrap">Bolu Alagbe, 2026</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const projects=[
+ {k:'Team project, in progress',t:'Endura-Arch',d:'AI powered pipeline that turns architectural blueprints into 3D models, built by a team of about eight. I build the frontend 3D viewer in Three.js and React, which renders the models generated by the FastAPI backend.',tags:['Three.js','React.js','FastAPI','Image processing'],big:true},
+ {k:'Machine learning',t:'Heart Disease Prediction',d:'Classification model on a Kaggle heart disease dataset, using logistic regression and evaluated on accuracy, precision and recall.',tags:['Python','Scikit-learn','Pandas']},
+ {k:'Data Science ML Club',t:'Business Loans and Insurance Claims',d:'Power BI dashboard and analysis on Canadian business loan and insurance claim data. Won the club\'s Data Analysis and Visualization Award.',tags:['Power BI','Python','R']},
+ {k:'NSBE, Technical Coordinator',t:'Mentorship App',d:'Built the frontend for the chapter\'s app that pairs mentors with mentees, and fixed the integration bugs that came up before it launched.',tags:['React.js','JavaScript','CSS']},
+ {k:'Personal',t:'Rhythm Game',d:'A Beat Saber style game that reads a song file and syncs the beats to the music, with real time input, sound effects and animation.',tags:['Game dev','Audio sync']}
+];
+document.getElementById('proj').innerHTML=projects.map(p=>`<article class="card${p.big?' big':''}"><div class="kind">${esc(p.k)}</div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><ul class="tags">${p.tags.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></article>`).join('');
+
+const corr=[['Study hours',0.734],['Physical activity',-0.341],['Social time',-0.086],['Extracurriculars',-0.032],['Sleep',-0.004]];
+document.getElementById('corr').innerHTML=corr.map(([n,v])=>{const z=33.33,w=Math.abs(v)*66.67,l=v>=0?z:z-w;return `<div class="bar"><span>${n}</span><div class="track"><div class="fill" style="left:${l}%;width:${w}%;background:${v>=0?'var(--mag)':'var(--neg)'}"></div><div class="zero"></div></div><span class="v">${v.toFixed(2)}</span></div>`}).join('');
+
+const xp=[
+ ['PrimeFlight Aviation Services, Ramp Agent','Apr 2025 to present','Coordinate aircraft arrivals and departures and handle check in, keeping turnarounds on schedule under strict safety rules.'],
+ ['National Society of Black Engineers, Technical Coordinator','Jun 2025 to Sep 2026','Built the frontend for the chapter\'s mentorship app and helped build and maintain the chapter\'s website.'],
+ ['Nike, Sales Associate and Back of House Associate','May 2023 to Apr 2025','Automated back of house reporting with Excel and VBA macros, cleaned up data quality issues, and handled sales and cash on the floor.'],
+ ['Insight (Vantage), Seasonal Sales Representative','May 2024 to Aug 2024','Sold pest control services door to door across Calgary.']
+];
+document.getElementById('xp').innerHTML=xp.map(([a,b,c])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span><p>${esc(c)}</p></div>`).join('');
+
+const sk=[['Languages','Python, SQL, R, Java, JavaScript, TypeScript, C#'],['Data and ML','Pandas, NumPy, Scikit-learn, Matplotlib, Plotly'],['Visualization','Power BI, Tableau, Excel (PivotTables, VBA, Power Query)'],['Data engineering','Databricks, Spark, Hadoop, Azure, AWS, ETL'],['Web','React.js, Node.js, FastAPI, Three.js, REST APIs'],['Databases','MariaDB, MongoDB, Oracle']];
+document.getElementById('skills').innerHTML=sk.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
