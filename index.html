@@ -29,12 +29,13 @@ img{max-width:100%;display:block}
 
 <style>
 nav{position:sticky;top:0;z-index:5;background:var(--land);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav{padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px 0;flex-wrap:wrap}
 nav b{font-weight:800;margin-right:auto}
 nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:10px 0}
 nav a:hover,nav a:focus-visible{color:var(--mag)}
 </style>
-<nav><div class="wrap"><b>Bolu Alagbe</b><a href="#projects">Projects</a><a href="#dashboards">Dashboards</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+<nav><div class="wrap"><b>Bolu Alagbe</b><a href="#projects">Projects</a><a href="#dashboards">Dashboards</a><a href="#experience">Experience</a><a href="#outside">About</a><a href="#contact">Contact</a></div></nav>
 
 <style>
 .hero{background:#14338f;color:#fff}
@@ -112,7 +113,7 @@ nav a:hover,nav a:focus-visible{color:var(--mag)}
 .hero .shot .zoom{padding:0;box-shadow:none}
 dialog#lb{max-width:96vw;max-height:96vh;padding:12px;border:0;border-radius:10px;background:var(--card);color:var(--ink)}
 dialog#lb::backdrop{background:rgba(5,15,40,.86)}
-#lb img{max-width:min(1600px,92vw);max-height:80vh;width:auto;margin:0 auto}
+#lb img{width:min(1600px,92vw);max-height:80vh;object-fit:contain;margin:0 auto}
 #lb p{margin:10px 4px 2px;font-size:15px;color:var(--soft);max-width:none}
 #lbx{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;border-radius:50%;background:#14338f;color:#fff;font-size:24px;line-height:1;cursor:pointer}
 @media(max-width:820px){.txt{grid-template-columns:minmax(0,1fr)}.ba{grid-template-columns:minmax(0,1fr)!important}}
@@ -209,6 +210,21 @@ dialog#lb::backdrop{background:rgba(5,15,40,.86)}
 </div></section>
 
 <style>
+#outside{background:var(--sea)}
+.ints{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
+.int{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:22px}
+.int svg{display:block;width:44px;height:44px;color:var(--mag);margin-bottom:12px}
+.int h3{font-size:18px;margin-bottom:6px}
+@media(max-width:900px){.ints{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.ints{grid-template-columns:minmax(0,1fr)}}
+.int p{margin:0;color:var(--soft);font-size:15px}
+</style>
+<section id="outside" class="band"><div class="wrap">
+  <h2>Outside of work</h2>
+  <p class="lede">A few things I'm into when I'm not studying or building something.</p>
+  <div class="ints" id="ints"></div>
+</div></section>
+
+<style>
 #contact{background:#14338f;color:#fff}
 #contact h2{color:#fff}
 #contact p{color:#d6e4ff;max-width:60ch}
@@ -256,6 +272,22 @@ document.getElementById('xp').innerHTML=xp.map(([a,b,c])=>`<div><b>${esc(a)}</b>
 
 const sk=[['Languages','Python, SQL, R, Java, JavaScript, TypeScript, C#'],['Data and ML','Pandas, NumPy, Scikit-learn, Matplotlib, Plotly'],['Visualization','Power BI, Tableau, Excel (PivotTables, VBA, Power Query)'],['Data engineering','Docker, Azure, AWS, Databricks, Spark, Hadoop, ETL'],['Web','React.js, Node.js, FastAPI, Three.js, REST APIs'],['Databases','MariaDB, MongoDB, Oracle']];
 document.getElementById('skills').innerHTML=sk.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`).join('');
+const ic={
+plane:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 27l14-3 10-15c1.5-2 4.5-1 4 1.5L31 24l10 2c2 .5 2 3 0 3.5L31 32l-3 9c-.5 1.5-2.5 1.5-3 0l-1-7-14-2c-2-.3-2-2.7 0-3"/></svg>',
+lift:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 24h40"/><rect x="9" y="14" width="5" height="20" rx="1.5"/><rect x="34" y="14" width="5" height="20" rx="1.5"/><rect x="15" y="18" width="4" height="12" rx="1"/><rect x="29" y="18" width="4" height="12" rx="1"/></svg>',
+pc:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="6" width="22" height="36" rx="3"/><circle cx="24" cy="17" r="5"/><circle cx="24" cy="31" r="5"/><path d="M17 39h3"/></svg>',
+film:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="12" width="28" height="24" rx="3"/><path d="M33 21l10-6v18l-10-6"/><path d="M12 30l5-6 4 4 3-3 4 5"/></svg>',
+car:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 31v-5l4-9c.6-1.4 2-2 3.4-2h21.2c1.4 0 2.8.6 3.4 2l4 9v5c0 1-.8 2-2 2H8c-1.2 0-2-1-2-2z"/><path d="M8 25h32"/><circle cx="14" cy="33" r="4"/><circle cx="34" cy="33" r="4"/></svg>',
+shirt:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 7c1 3 3 5 6 5s5-2 6-5l10 5-4 9-4-2v21H16V19l-4 2-4-9z"/></svg>'};
+const ints=[
+['plane','Aviation','I work around aircraft every day on the ramp, and I love flying and learning how aircraft systems work.'],
+['lift','Lifting','I train regularly and make gym content on Instagram.'],
+['pc','PC building','I built my own gaming PC and keep upgrading it.'],
+['film','Video editing','I edit and colour grade my own footage in DaVinci Resolve.'],
+['car','Cars','I do my own basic diagnostics and maintenance, and I\'m always looking at BMWs.'],
+['shirt','Fashion','I like putting outfits together and following what\'s new.']];
+document.getElementById('ints').innerHTML=ints.map(([i,h,p])=>`<div class="int">${ic[i]}<h3>${h}</h3><p>${esc(p)}</p></div>`).join('');
+
 const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');
 document.querySelectorAll('.zoom').forEach(b=>b.addEventListener('click',()=>{const im=b.querySelector('img');lbi.src=im.src;lbi.alt=im.alt;lbc.textContent=b.dataset.cap||im.alt;try{lb.showModal()}catch(e){window.open(im.src,'_blank')}}));
 document.getElementById('lbx').addEventListener('click',()=>lb.close());
